@@ -14,7 +14,8 @@
       "version": "1.7.0"
     },
     "vai-core": {
-      "version": "0.3.0"
+      "version": "0.4.0",
+      "notes": "Nuevo comando ui-r (consola F8): recarga las interfaces VAI sin reconectar."
     },
     "vai-customs": {
       "version": "0.6.2"
