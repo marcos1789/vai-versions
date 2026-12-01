@@ -26,7 +26,7 @@
       "version": "0.5.1"
     },
     "vai-ems": {
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "vai-evidence": {
       "version": "0.2.0"
@@ -56,7 +56,7 @@
       "version": "0.1.0"
     },
     "vai-mdw": {
-      "version": "0.23.0"
+      "version": "0.24.0"
     },
     "vai-mechanic": {
       "version": "0.16.0"
