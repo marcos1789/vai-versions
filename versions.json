@@ -5,7 +5,7 @@
   "changelog": "https://github.com/marcos1789/vai-versions#novedades",
   "resources": {
     "vai-admin": {
-      "version": "0.14.0"
+      "version": "0.15.0"
     },
     "vai-apariencia": {
       "version": "1.1.2"
