@@ -26,10 +26,10 @@
       "version": "0.5.3"
     },
     "vai-ems": {
-      "version": "0.9.5"
+      "version": "0.9.6"
     },
     "vai-enfermedades": {
-      "version": "0.1.0"
+      "version": "0.2.0"
     },
     "vai-evidence": {
       "version": "0.4.1"
@@ -50,7 +50,7 @@
       "version": "1.2.2"
     },
     "vai-inventory": {
-      "version": "1.21.7"
+      "version": "1.21.8"
     },
     "vai-keys": {
       "version": "0.13.1"
