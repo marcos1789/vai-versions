@@ -5,13 +5,13 @@
   "changelog": "https://github.com/marcos1789/vai-versions#novedades",
   "resources": {
     "vai-admin": {
-      "version": "0.12.2"
+      "version": "0.13.0"
     },
     "vai-apariencia": {
       "version": "1.1.2"
     },
     "vai-banking": {
-      "version": "0.10.2"
+      "version": "0.10.3"
     },
     "vai-chat": {
       "version": "1.7.0"
@@ -56,7 +56,7 @@
       "version": "0.1.0"
     },
     "vai-mdw": {
-      "version": "0.25.1"
+      "version": "0.25.3"
     },
     "vai-mechanic": {
       "version": "0.16.0"
@@ -65,10 +65,10 @@
       "version": "0.5.1"
     },
     "vai-phone": {
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     "vai-police": {
-      "version": "0.5.1"
+      "version": "0.5.2"
     },
     "vai-props": {
       "version": "0.7.0"
@@ -77,7 +77,7 @@
       "version": "0.3.1"
     },
     "vai-tablet": {
-      "version": "0.1.8"
+      "version": "0.1.9"
     },
     "vai-target": {
       "version": "0.9.1"
